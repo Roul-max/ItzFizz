@@ -188,7 +188,7 @@ npm run dev
 
 The application runs locally at:
 ```
-http://localhost:5173
+http://localhost:3000
 ```
 
 🎨 Design Philosophy
