@@ -4,9 +4,9 @@ ItzFizz Assignment
 🔗 Live Demo & Repository
 -------------------------
 
-*   **Live Demo:** _Add your deployed URL here_
+*   **Live Demo:** https://github.com/Roul-max/ItzFizz
     
-*   **GitHub Repository:** _Add your GitHub repository link here_
+*   **GitHub Repository:** https://roul-max.github.io/ItzFizz
     
 
 📌 Project Overview
